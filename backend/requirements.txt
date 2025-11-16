@@ -1,0 +1,55 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# AI & Agents
+langchain==0.1.4
+langchain-openai==0.0.5
+langchain-anthropic==0.1.1
+openai==1.10.0
+anthropic==0.8.1
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Web Scraping
+beautifulsoup4==4.12.3
+selenium==4.17.2
+requests==2.31.0
+aiohttp==3.9.1
+
+# Database
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+redis==5.0.1
+motor==3.3.2
+
+# Visualization & Reports
+matplotlib==3.8.2
+plotly==5.18.0
+reportlab==4.0.9
+jinja2==3.1.3
+
+# API Clients
+comtrade==0.3.1
+wbgapi==1.0.12
+python-dotenv==1.0.1
+
+# Utilities
+python-multipart==0.0.6
+httpx==0.26.0
+dateutil==2.8.2
+pycountry==23.12.11
+
+# CORS & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Caching
+aiocache==0.12.2
